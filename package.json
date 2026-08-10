@@ -1,0 +1,22 @@
+{
+  "name": "ai-knowledge-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-Powered Internal Knowledge Assistant - Full Stack Web Application",
+  "scripts": {
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "build": "cd client && npm run build"
+  },
+  "keywords": [
+    "rag",
+    "knowledge-assistant",
+    "express",
+    "react",
+    "postgresql",
+    "pgvector"
+  ],
+  "author": "",
+  "license": "ISC"
+}
